@@ -7,3 +7,9 @@ Public logo asset for Doudo Chain Merchants.
 ![Doudo Chain logo](doudo-chain.png)
 
 Download the original PNG directly: [doudo-chain.png](doudo-chain.png).
+
+## Onego Toys
+
+![Onego Toys logo](onegotoys.png)
+
+Download the PNG directly: [onegotoys.png](onegotoys.png).
